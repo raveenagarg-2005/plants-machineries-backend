@@ -1,0 +1,14 @@
+{
+  "watch": [
+    "src"
+  ],
+  "ext": "ts,json",
+  "ignore": [
+    "dist",
+    "node_modules",
+    "src/public",
+    "*.log"
+  ],
+  "exec": "tsx src/index.ts",
+  "delay": "200ms"
+}
